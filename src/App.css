@@ -1,0 +1,37 @@
+.auth-container {
+    background-image: url('../src/assets/images/auth-bg.jpg');
+    background-size: cover;
+    background-position: center center;
+}
+.bg-overlay {
+
+    background: linear-gradient(45deg, rgba(47, 140, 96, 0.6), rgba(0, 0, 0, 0.99));
+}
+.logo-container  {
+    height: 100px;
+}
+.logo-container img {
+    width: 250px;
+}
+.sidebar-container {
+    position: sticky;
+    top: 0;
+    height: calc(100vh);
+    overflow-y: auto;
+}
+.sidebar-container .ps-sidebar-container {
+    background-color: rgba(31, 38, 62, 1);
+    height: 100vh;
+    border-top-right-radius: 50px;
+}
+.sidebar-container .ps-menu-button {
+    color: white !important;
+    transition: all 1s;
+}
+.sidebar-container .ps-menu-button:hover {
+    background-color: rgba(0, 146, 77, 0.2) !important;
+    border-left: 4px solid rgba(0, 146, 77, 0.8);
+}
+.table-img {
+    width: 50px;
+}
